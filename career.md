@@ -60,11 +60,11 @@ I am drawn to problems that require both structured reasoning and creative think
 <div class="skills-grid">
   <div>
     <strong>Data Science Tools</strong><br>
-    Pandas, NumPy, SciPy, TensorFlow, PyTorch, XGBoost, Keras, Scikit-Learn, Transformers, SpaCy, Hugging Face, Apache Airflow, MLflow, Scrapy, Requests, Missingno, PuLP, DateTime, Regex, Vertex AI ADK
+    Pandas, NumPy, SciPy, TensorFlow, PyTorch, XGBoost, Keras, Scikit-Learn, Transformers, SpaCy, Hugging Face, Apache Airflow, MLflow, Scrapy, Requests, Missingno, PuLP, DateTime, Regex, Vertex AI ADK, Azure AI Search
   </div>
   <div>
     <strong>Machine Learning</strong><br>
-    Machine Learning, Deep Learning, Supervised Learning, Optimization, Unsupervised Learning, NLP, Computer Vision, Generative AI, LLMs, Agent Frameworks, MLOps, Hyperparameter Tuning, RAG, RLHF
+    Machine Learning, Deep Learning, Supervised Learning, Optimization, Unsupervised Learning, NLP, Computer Vision, Generative AI, LLMs, Agent Frameworks, MLOps, Hyperparameter Tuning, Multimodal RAG, RLHF
   </div>
   <div>
     <strong>Languages & Tools</strong><br>
@@ -72,7 +72,7 @@ I am drawn to problems that require both structured reasoning and creative think
   </div>
   <div>
     <strong>Databases & Cloud</strong><br>
-    PostgreSQL, MySQL, Data Warehousing, BigQuery, Cloud Run, Artifact Registry, Cloud Storage, Logging & Monitoring, Serverless Deployment, IAM Security, ETL/ELT Workflows, Data Interpretation, Cloud-agnostic architecture (GCP → AWS/Azure transferable)
+    Azure App Service, Cloud Run, Artifact Registry, Cloud Storage, BigQuery, PostgreSQL, MySQL, Data Warehousing, Logging & Monitoring, Serverless Deployment, IAM Security, ETL/ELT Workflows, Data Interpretation, Cloud-agnostic architecture (GCP / Azure)
   </div>
   <div>
     <strong>Visualization</strong><br>
@@ -96,8 +96,19 @@ I am drawn to problems that require both structured reasoning and creative think
   <div>
 
     <div class="project-entry">
+      <p class="project-title">Multimodal RAG-Based Conversational Agent for SharePoint Content</p>
+      <span class="project-meta">Novartis — June 2026 – Present</span>
+      <ul>
+        <li>Built a native, multimodal AI enrichment pipeline in Azure AI Search powering a RAG agent that lets Audit and Business teams query SharePoint content conversationally; deployed on Azure App Service.</li>
+        <li>Leading application-level access control to restrict usage to authorized users, with a planned next phase for SharePoint permission-aware retrieval.</li>
+      </ul>
+      <span class="insight-label">Insight gained</span>
+      <p class="placeholder">[Add reflection later.]</p>
+    </div>
+
+    <div class="project-entry">
       <p class="project-title">Generative AI-Based Telematics Insights Agent</p>
-      <span class="project-meta">myTVS (TVS & Sons) — 2025–Present</span>
+      <span class="project-meta">myTVS (TVS & Sons) — 2025–2026</span>
       <ul>
         <li>Built an agent using Google's Agent Development Kit (Vertex AI ADK) enabling users to interact with telematics databases using natural language instead of SQL.</li>
         <li>Deployed on Colab Enterprise runtime (Nvidia Tesla L4 GPU, 15GB RAM, 120GB SSD, n1-standard-4).</li>
