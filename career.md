@@ -4,198 +4,6 @@ title: "Career"
 permalink: /career/
 author_profile: false
 ---
-<script>
-if(sessionStorage.getItem("auth") !== "yes"){
-   window.location.href = "/password.html";
-}
-</script>
-<style>
-.career-section-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: start;
-  margin: 24px 0 40px;
-}
-
-.col-label {
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--ink-light);
-  margin-bottom: 14px;
-  display: block;
-}
-
-.project-entry {
-  border-left: 2px solid var(--border);
-  padding-left: 18px;
-  margin-bottom: 32px;
-  transition: border-left-color 0.2s;
-}
-.project-entry:hover { border-left-color: var(--rust); }
-
-.project-title {
-  font-family: var(--display);
-  font-style: italic;
-  font-size: 1.15rem;
-  font-weight: 400;
-  color: var(--ink);
-  margin: 0 0 4px 0;
-}
-
-.project-meta {
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--rust);
-  margin-bottom: 12px;
-  display: block;
-}
-
-.project-entry ul {
-  list-style: none !important;
-  padding: 0 !important;
-  margin: 0 0 10px !important;
-}
-.project-entry ul li {
-  padding: 5px 0 !important;
-  border-bottom: 1px solid var(--paper-alt) !important;
-  font-size: 0.92rem !important;
-  margin: 0 !important;
-}
-.project-entry ul li:last-child { border-bottom: none !important; }
-
-.insight-label {
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: #a8a29e;
-  margin-top: 10px;
-  display: block;
-}
-
-.placeholder {
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  color: #c8c1b8;
-  font-style: italic;
-}
-
-.ruled-list {
-  list-style: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-}
-.ruled-list li {
-  padding: 6px 0 !important;
-  border-bottom: 1px solid var(--paper-alt) !important;
-  font-size: 0.95rem !important;
-  margin: 0 !important;
-}
-.ruled-list li:last-child { border-bottom: none !important; }
-
-.closing-note {
-  font-style: italic;
-  color: var(--ink-light);
-  font-size: 0.93rem;
-  border-top: 1px solid var(--border);
-  padding-top: 24px;
-}
-
-/* ── CAREER INTRO ── */
-.career-intro {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 40px;
-  align-items: start;
-  margin-bottom: 32px;
-}
-
-/* ── CONTACT + PROFILE IMAGES ── */
-.career-contact {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  min-width: 220px;
-}
-
-.career-contact h3 {
-  display: none;
-}
-
-.career-contact p {
-  align-self: flex-start;
-  margin: 0;
-  font-size: 0.78rem;
-  color: var(--ink-light);
-  line-height: 1.8;
-}
-
-.profile-images {
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-  width: 100%;
-  margin-bottom: 4px;
-}
-
-.profile-images img {
-  width: 100px;
-  height: 100px;
-  border-radius: 8px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
-  object-fit: cover;
-  object-position: center top;
-  display: block;
-}
-
-/* ── RESEARCH IMAGES ── */
-.research-images {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  margin: 16px 0 10px;
-}
-
-.research-img-card {
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  overflow: hidden;
-  background: var(--paper-alt);
-}
-
-.research-img-card img {
-  width: 100%;
-  display: block;
-  object-fit: contain;
-  max-height: 200px;
-  background: #fff;
-  padding: 8px;
-}
-
-.research-img-caption {
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--ink-light);
-  padding: 8px 10px;
-  border-top: 1px solid var(--border);
-  text-align: center;
-}
-
-@media (max-width: 900px) {
-  .career-section-grid { grid-template-columns: 1fr; }
-  .career-intro        { grid-template-columns: 1fr; }
-  .research-images     { grid-template-columns: 1fr; }
-  .profile-images img  { width: 90px; height: 90px; }
-}
-</style>
 
 <div class="career-intro">
   <div class="career-summary">
@@ -210,8 +18,8 @@ I am drawn to problems that require both structured reasoning and creative think
   <div class="career-contact">
 
 <div class="profile-images">
-  <img src="{{ '/images/shashi_passport_size.png' | relative_url }}" alt="Shashi — Passport Photo">
-  <img src="{{ '/images/shashi_screenshot_2_v.png' | relative_url }}" alt="Shashi">
+  <img src="{{ '/images/shashi_passport_size.png' | relative_url }}" alt="Shashi — Passport Photo" loading="lazy" decoding="async" width="100" height="100">
+  <img src="{{ '/images/shashi_screenshot_2_v.png' | relative_url }}" alt="Shashi" loading="lazy" decoding="async" width="100" height="100">
 </div>
 
 <p>
@@ -347,11 +155,11 @@ I am drawn to problems that require both structured reasoning and creative think
 
       <div class="research-images">
         <div class="research-img-card">
-          <img src="{{ '/images/quantum_mechanis.png' | relative_url }}" alt="Schrödinger Wave Equation">
+          <img src="{{ '/images/quantum_mechanis.png' | relative_url }}" alt="Schrödinger Wave Equation" loading="lazy" decoding="async">
           <div class="research-img-caption">Schrödinger Wave Equation — Quantum Mechanical Basis</div>
         </div>
         <div class="research-img-card">
-          <img src="{{ '/images/metropolis.png' | relative_url }}" alt="Metropolis Algorithm — Monte Carlo">
+          <img src="{{ '/images/metropolis.png' | relative_url }}" alt="Metropolis Algorithm — Monte Carlo" loading="lazy" decoding="async">
           <div class="research-img-caption">Metropolis Criterion — MC Accept / Reject</div>
         </div>
       </div>

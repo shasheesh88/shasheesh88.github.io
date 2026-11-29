@@ -1,21 +1,35 @@
 title: "Shasheesh"
 name: "Shasheesh"
-description: "My journey, ideas and life"
+description: "My journey, ideas and life — personal digital environment."
+url: "https://shasheesh88.github.io"
+repository: "shasheesh88/shasheesh88.github.io"
 
 remote_theme: "mmistakes/minimal-mistakes"
 
 plugins:
   - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 author:
   name: "Shasheesh"
+  avatar: "/images/shashi_passport_size.png"
   bio: "Explorer of life"
   location: "Earth"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/shasheesh88"
 
 minimal_mistakes_skin: "default"
+locale: "en-US"
 
 markdown: kramdown
 permalink: /:categories/:title/
 
+words_per_minute: 200
+
 sass:
   style: compressed
+

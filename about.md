@@ -4,85 +4,6 @@ title: "About Me"
 permalink: /about/
 author_profile: false
 ---
-<script>
-if(sessionStorage.getItem("auth") !== "yes"){
-   window.location.href = "/password.html";
-}
-</script>
-<style>
-/* Layout only — typography comes from main.scss */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: start;
-  margin-bottom: 40px;
-}
-
-.section-label {
-  font-family: var(--display);
-  font-style: italic;
-  font-size: 1.45rem;
-  font-weight: 400;
-  color: var(--ink);
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 6px;
-  margin: 0 0 20px 0;
-}
-
-.interests-block {
-  background: var(--paper-alt) !important;
-  border: 1px solid var(--border) !important;
-  padding: 28px !important;
-}
-.interests-block ul {
-  list-style: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-}
-.interests-block ul li {
-  padding: 7px 0 !important;
-  border-bottom: 1px solid var(--border) !important;
-  font-style: italic !important;
-  margin: 0 !important;
-}
-.interests-block ul li:last-child {
-  border-bottom: none !important;
-}
-
-.about-image img {
-  width: 100%;
-  display: block;
-  filter: sepia(12%) contrast(0.95);
-}
-
-.vision-block {
-  border-left: 2px solid var(--rust);
-  background: var(--rust-faint);
-  padding: 14px 22px;
-  margin: 16px 0;
-  font-style: italic;
-  color: var(--ink-mid);
-  font-size: 1rem;
-}
-.vision-block p {
-  margin: 0 0 10px 0 !important;
-}
-.vision-block p:last-child {
-  margin-bottom: 0 !important;
-}
-
-.about-divider {
-  border: none;
-  border-top: 1px solid var(--border);
-  margin: 36px 0;
-}
-
-@media (max-width: 800px) {
-  .about-grid { grid-template-columns: 1fr; }
-}
-</style>
 
 <hr class="about-divider" style="margin-top:0;">
 
@@ -107,7 +28,7 @@ if(sessionStorage.getItem("auth") !== "yes"){
       </ul>
     </div>
     <div class="about-image" style="margin-top:20px;">
-      <img src="/images/A_calm_countryside_river_at_sunset__A_person_sits_peacefully_on_the_grassy_bank__fishing_with_a_simp.png" alt="Fishing at sunset" />
+      <img src="{{ '/images/A_calm_countryside_river_at_sunset__A_person_sits_peacefully_on_the_grassy_bank__fishing_with_a_simp.jpg' | relative_url }}" alt="Fishing at sunset" loading="lazy" decoding="async" width="1344" height="768" />
     </div>
   </div>
 </div>

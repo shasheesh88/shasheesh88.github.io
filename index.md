@@ -4,12 +4,6 @@ title: ""
 author_profile: true
 ---
 
-<script>
-if(sessionStorage.getItem("auth") !== "yes"){
-   window.location.href = "/password.html";
-}
-</script>
-
 # Shasheesh
 
 **A mind in progress. A life under construction.**

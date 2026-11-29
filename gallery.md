@@ -4,177 +4,6 @@ title: "Gallery"
 permalink: /gallery/
 author_profile: false
 ---
-<script>
-if(sessionStorage.getItem("auth") !== "yes"){
-   window.location.href = "/password.html";
-}
-</script>
-
-<style>
-/* ── PHOTO GRID ── */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 24px;
-  padding: 20px 0;
-}
-
-.gallery-item {
-  background: #1a1a2e;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-  transition: transform 0.2s ease;
-}
-
-.gallery-item:hover {
-  transform: translateY(-4px);
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  display: block;
-}
-
-.gallery-item p {
-  padding: 12px 14px;
-  margin: 0;
-  font-size: 0.88rem;
-  color: #ccc;
-  line-height: 1.5;
-}
-
-/* ── VIDEO SECTION ── */
-.video-section {
-  margin-top: 48px;
-}
-
-.video-section h2 {
-  font-size: 1.6rem;
-  margin-bottom: 24px;
-  color: #eee;
-  border-left: 4px solid #e07b39;
-  padding-left: 12px;
-}
-
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 28px;
-}
-
-.video-card {
-  background: #12121f;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
-}
-
-.video-card video {
-  width: 100%;
-  display: block;
-  background: #000;
-  max-height: 220px;
-  object-fit: cover;
-}
-
-.video-info {
-  padding: 12px 14px 6px;
-}
-
-.video-info h3 {
-  margin: 0 0 4px;
-  font-size: 1rem;
-  color: #f0f0f0;
-}
-
-.video-info p {
-  margin: 0 0 10px;
-  font-size: 0.82rem;
-  color: #aaa;
-  line-height: 1.4;
-}
-
-/* ── BADGES ── */
-.badge {
-  display: inline-block;
-  font-size: 0.7rem;
-  padding: 2px 8px;
-  border-radius: 20px;
-  margin-bottom: 6px;
-  font-weight: 600;
-  color: #fff;
-}
-.badge-my-video   { background: #2e4ccc; }
-.badge-animation  { background: #7c3aed; }
-.badge-documentary { background: #0f7a55; }
-.badge-film       { background: #b45309; }
-
-/* ── VIDEO CONTROLS ── */
-.video-controls {
-  display: flex;
-  gap: 8px;
-  padding: 0 14px 14px;
-}
-
-.btn-play-pause {
-  padding: 7px 20px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 0.82rem;
-  font-weight: 600;
-  background: #2ecc71;
-  color: #fff;
-  min-width: 90px;
-  transition: background 0.2s, transform 0.1s;
-}
-
-.btn-play-pause.playing {
-  background: #f39c12;
-}
-
-.btn-play-pause:hover  { filter: brightness(1.1); }
-.btn-play-pause:active { transform: scale(0.96);  }
-
-.btn-stop {
-  padding: 7px 16px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 0.82rem;
-  font-weight: 600;
-  background: #e74c3c;
-  color: #fff;
-  transition: background 0.2s, transform 0.1s;
-}
-
-.btn-stop:hover  { background: #c0392b; }
-.btn-stop:active { transform: scale(0.96); }
-
-.btn-stop:disabled {
-  background: #555;
-  cursor: not-allowed;
-  opacity: 0.5;
-}
-
-/* ── COPYRIGHT ── */
-.copyright-notice {
-  margin: 0 14px 14px;
-  font-size: 0.72rem;
-  color: #666;
-  border-top: 1px solid #2a2a3e;
-  padding-top: 8px;
-  line-height: 1.5;
-}
-
-.copyright-notice .label {
-  color: #e07b39;
-  font-weight: 700;
-}
-</style>
 
 <!-- ════════════════════════════════
      PHOTO GALLERY
@@ -182,31 +11,32 @@ if(sessionStorage.getItem("auth") !== "yes"){
 <div class="gallery-grid">
 
   <div class="gallery-item">
-    <img src="{{ '/images/kalam_sir.jpeg' | relative_url }}" alt="A.P.J. Abdul Kalam">
+    <img src="{{ '/images/kalam_sir.jpeg' | relative_url }}" alt="A.P.J. Abdul Kalam" loading="lazy" decoding="async" width="853" height="1280">
     <p>Inspiration through humility, knowledge, and dedication to learning.</p>
   </div>
 
   <div class="gallery-item">
-    <img src="{{ '/images/lincoln.jpeg' | relative_url }}" alt="Abraham Lincoln">
+    <img src="{{ '/images/lincoln.jpeg' | relative_url }}" alt="Abraham Lincoln" loading="lazy" decoding="async" width="853" height="1280">
     <p>Leadership rooted in integrity, resilience, and moral courage.</p>
   </div>
 
   <div class="gallery-item">
-    <img src="{{ '/images/ammamma.jpeg' | relative_url }}" alt="Ammamma">
+    <img src="{{ '/images/ammamma.jpeg' | relative_url }}" alt="Ammamma" loading="lazy" decoding="async" width="853" height="1280">
     <p>A reminder that strength, sacrifice, and wisdom often begin at home.</p>
   </div>
 
   <div class="gallery-item">
-    <img src="{{ '/images/mindful.jpeg' | relative_url }}" alt="Mindfulness Reminder">
+    <img src="{{ '/images/mindful.jpeg' | relative_url }}" alt="Mindfulness Reminder" loading="lazy" decoding="async" width="853" height="1280">
     <p>Stay present. Focus on what can be controlled. Think clearly.</p>
   </div>
-    <div class="gallery-item">
-    <img src="{{ '/images/shashi_independence_day.jpg' | relative_url }}" alt="Independence Day">
+
+  <div class="gallery-item">
+    <img src="{{ '/images/shashi_independence_day.jpg' | relative_url }}" alt="Independence Day" loading="lazy" decoding="async" width="738" height="1600">
     <p>Standing proud on Independence Day — a moment of patriotism, unity, and remembrance of those who gave us freedom.</p>
   </div>
 
   <div class="gallery-item">
-    <img src="{{ '/images/volleyball_team_2022.jpg' | relative_url }}" alt="Volleyball Team 2022">
+    <img src="{{ '/images/volleyball_team_2022.jpg' | relative_url }}" alt="Volleyball Team 2022" loading="lazy" decoding="async" width="1280" height="960">
     <p>On the court with the crew — friendships built through sweat, teamwork, and the love of the game. 🏐</p>
   </div>
 
@@ -221,7 +51,7 @@ if(sessionStorage.getItem("auth") !== "yes"){
 
     <!-- 1. Childhood Animation -->
     <div class="video-card">
-      <video id="vid-childhood" preload="metadata">
+      <video id="vid-childhood" preload="none" poster="{{ '/images/poster_childhood.jpg' | relative_url }}" playsinline>
         <source src="{{ '/images/childhood.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
@@ -245,7 +75,7 @@ if(sessionStorage.getItem("auth") !== "yes"){
 
     <!-- 2. Honey Documentary -->
     <div class="video-card">
-      <video id="vid-honey" preload="metadata">
+      <video id="vid-honey" preload="none" poster="{{ '/images/poster_honey.jpg' | relative_url }}" playsinline>
         <source src="{{ '/images/honey.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
@@ -270,7 +100,7 @@ if(sessionStorage.getItem("auth") !== "yes"){
 
     <!-- 3. Otters Documentary -->
     <div class="video-card">
-      <video id="vid-otters" preload="metadata">
+      <video id="vid-otters" preload="none" poster="{{ '/images/poster_otters.jpg' | relative_url }}" playsinline>
         <source src="{{ '/images/otters.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
@@ -295,7 +125,7 @@ if(sessionStorage.getItem("auth") !== "yes"){
 
     <!-- 4. Shashi Badminton — Civil -->
     <div class="video-card">
-      <video id="vid-shashi-civi" preload="metadata">
+      <video id="vid-shashi-civi" preload="none" poster="{{ '/images/poster_shashi_civi.jpg' | relative_url }}" playsinline>
         <source src="{{ '/images/VID-20240107-WA0064.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
@@ -318,7 +148,7 @@ if(sessionStorage.getItem("auth") !== "yes"){
 
     <!-- 5. Shashi Badminton — Bat -->
     <div class="video-card">
-      <video id="vid-shashi-bat" preload="metadata">
+      <video id="vid-shashi-bat" preload="none" poster="{{ '/images/poster_shashi_bat.jpg' | relative_url }}" playsinline>
         <source src="{{ '/images/shashi_bat.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
